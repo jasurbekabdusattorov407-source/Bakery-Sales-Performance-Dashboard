@@ -1,0 +1,291 @@
+dashboard_title: Bakery Sales Performance Dashboard
+description: null
+css: ''
+slug: null
+certified_by: ''
+certification_details: ''
+published: true
+uuid: e58e65e5-ad50-4a0b-a3a7-156e72e9ffb5
+position:
+  CHART-explore-172-1:
+    children: []
+    id: CHART-explore-172-1
+    meta:
+      chartId: 172
+      height: 22
+      sliceName: Total Sales
+      uuid: 7cd5c77e-cf46-4e66-a0cd-f3362d0fd47e
+      width: 3
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-R_Ac3bwNx4OYEpVv8J1Tj
+    type: CHART
+  CHART-explore-173-1:
+    children: []
+    id: CHART-explore-173-1
+    meta:
+      chartId: 173
+      height: 22
+      sliceName: Units Sold
+      uuid: 796c7a7b-c440-43bb-8e37-7c40b652a367
+      width: 3
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-R_Ac3bwNx4OYEpVv8J1Tj
+    type: CHART
+  CHART-explore-174-1:
+    children: []
+    id: CHART-explore-174-1
+    meta:
+      chartId: 174
+      height: 22
+      sliceName: Total Profit
+      uuid: fe0d9a2e-a65f-4d92-94fe-cb1b39a7c605
+      width: 3
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-R_Ac3bwNx4OYEpVv8J1Tj
+    type: CHART
+  CHART-explore-175-1:
+    children: []
+    id: CHART-explore-175-1
+    meta:
+      chartId: 175
+      height: 22
+      sliceName: Profit Margin
+      uuid: a08790e5-13bb-4d54-a4fd-c49ffdf51d3f
+      width: 3
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-R_Ac3bwNx4OYEpVv8J1Tj
+    type: CHART
+  DASHBOARD_VERSION_KEY: v2
+  GRID_ID:
+    children:
+    - ROW-R_Ac3bwNx4OYEpVv8J1Tj
+    - ROW-N-2J0ELKIH
+    id: GRID_ID
+    parents:
+    - ROOT_ID
+    type: GRID
+  HEADER_ID:
+    id: HEADER_ID
+    meta:
+      text: Bakery Sales Performance Dashboard
+    type: HEADER
+  ROOT_ID:
+    children:
+    - GRID_ID
+    id: ROOT_ID
+    type: ROOT
+  ROW-R_Ac3bwNx4OYEpVv8J1Tj:
+    children:
+    - CHART-explore-172-1
+    - CHART-explore-174-1
+    - CHART-explore-173-1
+    - CHART-explore-175-1
+    id: ROW-R_Ac3bwNx4OYEpVv8J1Tj
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: ROW
+  ROW-N-2J0ELKIH:
+    children:
+    - CHART-SQD7TLY3
+    - CHART-CFC017TJ
+    - CHART-JN1NUQ8N
+    - CHART-8Y3CS4TW
+    - CHART-3PDLSXQD
+    - CHART-HOJNCFIK
+    id: ROW-N-2J0ELKIH
+    meta:
+      '0': ROOT_ID
+      background: BACKGROUND_TRANSPARENT
+    type: ROW
+    parents:
+    - ROOT_ID
+    - GRID_ID
+  CHART-SQD7TLY3:
+    children: []
+    id: CHART-SQD7TLY3
+    meta:
+      chartId: 181
+      height: 50
+      sliceName: Sales Treemap
+      uuid: e16bfd42-0230-450f-9219-ccf3bb30b0d1
+      width: 4
+    type: CHART
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-N-2J0ELKIH
+  CHART-CFC017TJ:
+    children: []
+    id: CHART-CFC017TJ
+    meta:
+      chartId: 178
+      height: 50
+      sliceName: Region Bar
+      uuid: fde260d7-5a73-45db-8250-3aa9c1427e66
+      width: 4
+    type: CHART
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-N-2J0ELKIH
+  CHART-JN1NUQ8N:
+    children: []
+    id: CHART-JN1NUQ8N
+    meta:
+      chartId: 177
+      height: 50
+      sliceName: Sales Percentage
+      uuid: dc917bb7-10af-4892-a9b3-b295ba1975ed
+      width: 4
+    type: CHART
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-N-2J0ELKIH
+  CHART-8Y3CS4TW:
+    children: []
+    id: CHART-8Y3CS4TW
+    meta:
+      chartId: 180
+      height: 50
+      sliceName: Sales Table
+      uuid: 212e59b0-37f6-4805-a831-67973dbfa727
+      width: 4
+    type: CHART
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-N-2J0ELKIH
+  CHART-3PDLSXQD:
+    children: []
+    id: CHART-3PDLSXQD
+    meta:
+      chartId: 179
+      height: 50
+      sliceName: Quantity & Profit
+      uuid: 6335ccd5-1917-4e77-98cc-e6adc3a244d8
+      width: 4
+    type: CHART
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-N-2J0ELKIH
+  CHART-HOJNCFIK:
+    children: []
+    id: CHART-HOJNCFIK
+    meta:
+      chartId: 176
+      height: 50
+      sliceName: Line of Sales
+      uuid: 96608e6c-ef50-45b8-ac4f-58b93242b877
+      width: 4
+    type: CHART
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - ROW-N-2J0ELKIH
+metadata:
+  color_scheme_domain: []
+  shared_label_colors:
+  - Confections
+  - Desserts
+  - Pastries
+  map_label_colors: {}
+  label_colors: {}
+  chart_configuration: {}
+  global_chart_configuration:
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded: []
+    chartsInScope:
+    - 172
+    - 173
+    - 174
+    - 175
+  native_filter_configuration:
+  - name: Date
+    filterType: filter_time
+    description: ''
+    type: NATIVE_FILTER
+    defaultValueQueriesData: null
+    requiredFirst: {}
+    controlValues:
+      enableEmptyFilter: false
+    scope:
+      excluded: []
+      rootPath:
+      - ROOT_ID
+    id: NATIVE_FILTER-awVLSojW516j0AmZQwHDw
+  - id: NATIVE_FILTER-OGzGk7VCLunN2OFG7o2CJ
+    type: NATIVE_FILTER
+    name: Region
+    filterType: filter_select
+    description: ''
+    targets:
+    - column:
+        name: region
+      datasetUuid: 25df7449-179d-43a9-a5d9-378b2d722cbe
+    scope:
+      excluded: []
+      rootPath:
+      - ROOT_ID
+    controlValues:
+      enableEmptyFilter: false
+      defaultToFirstItem: false
+      creatable: false
+      multiSelect: true
+      searchAllOptions: true
+      inverseSelection: false
+    defaultDataMask:
+      extraFormData: {}
+      filterState: {}
+      ownState: {}
+    cascadeParentIds: []
+    sortMetric: null
+  - id: NATIVE_FILTER-Czwlsn2Bk1PF7lrjlOAcw
+    type: NATIVE_FILTER
+    name: Category
+    filterType: filter_select
+    description: ''
+    targets:
+    - column:
+        name: category
+      datasetUuid: 25df7449-179d-43a9-a5d9-378b2d722cbe
+    scope:
+      excluded: []
+      rootPath:
+      - ROOT_ID
+    controlValues:
+      enableEmptyFilter: false
+      defaultToFirstItem: false
+      creatable: false
+      multiSelect: true
+      searchAllOptions: true
+      inverseSelection: false
+    defaultDataMask:
+      extraFormData: {}
+      filterState: {}
+      ownState: {}
+    cascadeParentIds: []
+    sortMetric: null
+  chart_customization_config: []
+  color_scheme: ''
+  refresh_frequency: 0
+  expanded_slices: {}
+  timed_refresh_immune_slices: []
+  cross_filters_enabled: true
+  default_filters: '{}'
+theme_uuid: null
+version: 1.0.0
